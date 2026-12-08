@@ -1,0 +1,23 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 大图 / 压缩包（不进仓库）
+*.zip
+*.rar
+*.7z
+*.psd
+*.ai
+wechat-covers/
+xhs-queue/
+
+# 环境与密钥
+.env
+.env.*
